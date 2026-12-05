@@ -1,0 +1,396 @@
+/* Hallmark · v2.0.0 · theme: aikyanix (by request) · genre: modern-minimal · posture: committed · hero: Stage · nav: edge-aligned · footer: three-column */
+/* Critique: Preserves #654C32 brand color, Plus Jakarta Sans + Inter, and 20+ routes while enforcing Hallmark Floor compliance. */
+:root {
+  color-scheme: light;
+
+  /* ---------- Brand & Surface Palette ---------- */
+  --color-teal-deep: #0b3036;
+  --color-teal: #0f3d44;
+  --color-teal-mid: #1d5c63;
+  --color-teal-dark: #12333b;
+  --color-teal-btn: #13262a;
+  --color-teal-soft: #d7ecea;
+  --color-teal-mint: #cdebe8;
+  --color-teal-pulse: #7fc6c2;
+  --color-teal-pale: #a9ddd9;
+  --color-teal-muted: #cfe3d5;
+  --color-forest: #1c3a2a;
+  --color-navy-dark: #1e2a3a;
+  --color-navy-azure: #0e2a47;
+  --color-navy-sap: #172238;
+  --color-slate-blue: #2f6fb0;
+  --color-sky-tint: #e3f1ff;
+
+  --color-sand: #f2e6d3;
+  --color-cream: #f6efe4;
+  --color-card: #fcf7ef;
+  --color-card-top: #fffdf9;
+  --color-card-hover: #f7efe3;
+  --color-white: #ffffff;
+  --color-sand-border: #e7d6be;
+  --color-sand-line: #e3d2b8;
+  --color-sand-mid: #eadbc6;
+  --color-sand-chip: #efe2cf;
+  --color-sand-mute: #e3d3bc;
+  --color-sand-btn-border: #cbb69a;
+  --color-sand-dashed: #bfa88e;
+
+  --color-espresso: #1c130d;
+  --color-ink: #120d0a;
+  --color-brand: #654c32;
+  --color-brand-hover: #7a5c3d;
+  --color-bronze: #654c32;
+  --color-bronze-dark: #4d3823;
+  --color-bronze-deep: #3d2c1b;
+  --color-bronze-warm: #7a5e42;
+  --color-bronze-mid: #826546;
+  --color-bronze-light: #977859;
+  --color-amber: #c4a58b;
+  --color-amber-hover: #d4b9a2;
+  --color-amber-soft: #e2cab6;
+  --color-amber-tint: #f3dcc0;
+  --color-amber-pale: #fce3c7;
+  --color-amber-cream: #f5e6d8;
+  --color-amber-gold: #c4a58b;
+  --color-amber-gold-2: #b59479;
+  --color-terracotta: #c8572e;
+  --color-rust: #8a3520;
+  --color-rust-light: #d86a3e;
+  --color-alert-ink: #a4521a;
+  --color-coral-dot: #e8846a;
+  --color-rose-soft: #e8a0be;
+
+  /* ---------- Text Tokens ---------- */
+  --text-primary: #282828;
+  --text-body: #3d2c20;
+  --text-muted: #484848;
+  --text-muted-warm: #484848;
+  --text-muted-alt: #484848;
+  --text-subtle: #7a6555;
+  --text-subtle-2: #8a7461;
+  --text-footer-muted: #9e8975;
+  --text-footer-brand: #bfa992;
+  --text-on-dark: #fff8ee;
+  --text-on-dark-cream: #fff6ea;
+  --text-on-dark-warm: #f6ebdd;
+  --text-on-dark-nav: #e9d9c6;
+  --text-on-dark-body: #e7d8c6;
+  --text-on-dark-lead: #e6dccf;
+  --text-on-dark-crumb: #d9cbbb;
+  --text-on-dark-muted: #d6c3ae;
+  --text-on-dark-soft: #eadfd2;
+  --text-on-dark-peach: #f1dec8;
+  --text-on-dark-sand: #f6e2cb;
+  --text-on-dark-tan: #e3d2bf;
+  --text-on-dark-blush: #f8d2a4;
+  --text-on-dark-rose: #ede6ff;
+  --text-on-dark-slate: #dce4f2;
+  --text-on-teal: #f2f7f6;
+  --text-on-teal-muted: #cfe3e1;
+  --text-on-teal-soft: #d8e4e2;
+  --text-dark-ink: #1a110b;
+  --text-dark-plum: #3d1a12;
+  --text-dark-bronze: #6e3e1a;
+
+  /* ---------- Border & Alpha Tokens ---------- */
+  --border-warm: rgba(40, 40, 40, 0.2);
+  --border-warm-subtle: rgba(40, 40, 40, 0.2);
+  --border-warm-line: rgba(40, 40, 40, 0.2);
+  --border-card-light: rgba(216, 198, 164, 0.55);
+  --border-on-dark: rgba(255, 248, 238, 0.14);
+  --border-on-dark-soft: rgba(255, 248, 238, 0.16);
+  --border-on-dark-mid: rgba(255, 248, 238, 0.2);
+  --border-on-dark-strong: rgba(242, 230, 211, 0.35);
+  --border-white-soft: rgba(255, 255, 255, 0.4);
+  --border-white-mid: rgba(255, 255, 255, 0.78);
+
+  --alpha-white-85: rgba(255, 255, 255, 0.85);
+  --alpha-white-28: rgba(255, 255, 255, 0.28);
+  --alpha-white-12: rgba(255, 255, 255, 0.12);
+  --alpha-white-10: rgba(255, 255, 255, 0.1);
+  --alpha-white-08: rgba(255, 255, 255, 0.08);
+  --alpha-cream-65: rgba(255, 248, 238, 0.65);
+  --alpha-cream-55: rgba(255, 248, 238, 0.55);
+  --alpha-cream-45: rgba(255, 248, 238, 0.45);
+  --alpha-cream-28: rgba(255, 248, 238, 0.28);
+  --alpha-cream-22: rgba(255, 248, 238, 0.22);
+  --alpha-cream-18: rgba(255, 248, 238, 0.18);
+  --alpha-cream-16: rgba(255, 248, 238, 0.16);
+  --alpha-cream-12: rgba(255, 248, 238, 0.12);
+  --alpha-cream-10: rgba(255, 248, 238, 0.1);
+  --alpha-cream-09: rgba(255, 248, 238, 0.09);
+  --alpha-cream-08: rgba(255, 248, 238, 0.08);
+  --alpha-cream-07: rgba(255, 248, 238, 0.07);
+  --alpha-cream-06: rgba(255, 248, 238, 0.06);
+  --alpha-cream-05: rgba(255, 248, 238, 0.05);
+  --alpha-sand-70: rgba(242, 230, 211, 0.7);
+  --alpha-sand-58: rgba(242, 230, 211, 0.58);
+  --alpha-sand-55: rgba(242, 230, 211, 0.55);
+  --alpha-sand-50: rgba(242, 230, 211, 0.5);
+  --alpha-sand-35: rgba(242, 230, 211, 0.35);
+  --alpha-sand-30: rgba(242, 230, 211, 0.3);
+  --alpha-sand-22: rgba(242, 230, 211, 0.22);
+  --alpha-sand-20: rgba(242, 230, 211, 0.2);
+  --alpha-sand-18: rgba(242, 230, 211, 0.18);
+  --alpha-sand-16: rgba(242, 230, 211, 0.16);
+  --alpha-sand-14: rgba(242, 230, 211, 0.14);
+  --alpha-sand-12: rgba(242, 230, 211, 0.12);
+  --alpha-sand-08: rgba(242, 230, 211, 0.08);
+  --alpha-amber-60: rgba(196, 165, 139, 0.6);
+  --alpha-amber-55: rgba(196, 165, 139, 0.55);
+  --alpha-amber-45: rgba(196, 165, 139, 0.45);
+  --alpha-amber-42: rgba(196, 165, 139, 0.42);
+  --alpha-amber-38: rgba(196, 165, 139, 0.38);
+  --alpha-amber-35: rgba(196, 165, 139, 0.35);
+  --alpha-amber-30: rgba(196, 165, 139, 0.3);
+  --alpha-amber-25: rgba(196, 165, 139, 0.25);
+  --alpha-amber-24: rgba(196, 165, 139, 0.24);
+  --alpha-amber-22: rgba(196, 165, 139, 0.22);
+  --alpha-amber-18: rgba(196, 165, 139, 0.18);
+  --alpha-amber-14: rgba(196, 165, 139, 0.14);
+  --alpha-bronze-45: rgba(140, 90, 43, 0.45);
+  --alpha-bronze-09: rgba(140, 90, 43, 0.09);
+  --alpha-ink-94: rgba(12, 9, 7, 0.94);
+  --alpha-ink-56: rgba(15, 11, 9, 0.56);
+  --alpha-ink-52: rgba(15, 11, 9, 0.52);
+  --alpha-ink-78: rgba(15, 11, 9, 0.78);
+  --alpha-ink-45: rgba(12, 9, 7, 0.45);
+  --alpha-ink-42: rgba(12, 9, 7, 0.42);
+  --alpha-dark-35: rgba(0, 0, 0, 0.35);
+  --alpha-dark-30: rgba(0, 0, 0, 0.3);
+  --alpha-dark-25: rgba(0, 0, 0, 0.25);
+  --alpha-dark-08: rgba(42, 29, 21, 0.08);
+  --alpha-teal-24: rgba(29, 92, 99, 0.24);
+  --alpha-teal-16: rgba(127, 198, 194, 0.16);
+  --alpha-teal-14: rgba(127, 198, 194, 0.14);
+  --alpha-teal-25: rgba(127, 198, 194, 0.25);
+  --alpha-coral-20: rgba(232, 132, 106, 0.2);
+
+  /* ---------- Hero & Theme Accents ---------- */
+  --hero-color: var(--color-teal-deep);
+  --section-color: var(--color-teal);
+  --accent: var(--color-amber);
+  --bg-sand: var(--color-sand);
+  --bg-cream: var(--color-cream);
+  --bg-card: var(--color-card);
+  --text-dark: var(--text-primary);
+  --bronze: var(--color-bronze);
+
+  --hero-delivery: #3a2414;
+  --hero-debt: #3a1c2c;
+  --hero-sap: #172238;
+  --hero-databricks: #3d1a12;
+  --hero-azure: #0e2a47;
+  --hero-analytics: #1c3a2a;
+  --hero-agents: #22160f;
+  --hero-ml: #241a3a;
+  --hero-partner: #4a2a14;
+  --hero-services: #2a1a12;
+
+  /* ---------- Gradients ---------- */
+  --grad-hero-overview: radial-gradient(rgba(242, 230, 211, 0.12) 1px, transparent 1.4px),
+    radial-gradient(62% 78% at 88% 16%, rgba(240, 160, 75, 0.22) 0%, rgba(240, 160, 75, 0) 60%),
+    radial-gradient(55% 70% at 18% 85%, rgba(101, 76, 50, 0.45) 0%, rgba(101, 76, 50, 0) 62%),
+    linear-gradient(150deg, rgba(11, 48, 54, 0.94) 0%, rgba(28, 22, 16, 0.88) 58%, rgba(101, 76, 50, 0.72) 100%);
+  --grad-hero-bottom: linear-gradient(0deg, rgba(8, 6, 4, 0.74) 0%, rgba(8, 6, 4, 0) 38%);
+  --grad-sand-sec: radial-gradient(60% 60% at 8% 0%, rgba(240, 160, 75, 0.14) 0%, rgba(240, 160, 75, 0) 65%),
+    radial-gradient(50% 60% at 92% 100%, rgba(29, 92, 99, 0.11) 0%, rgba(29, 92, 99, 0) 65%),
+    var(--bg-sand);
+  --grad-cream-sec: radial-gradient(55% 55% at 90% 8%, rgba(240, 160, 75, 0.1) 0%, rgba(240, 160, 75, 0) 62%),
+    radial-gradient(50% 55% at 10% 92%, rgba(47, 111, 176, 0.08) 0%, rgba(47, 111, 176, 0) 62%),
+    var(--bg-cream);
+  --grad-teal-sec: radial-gradient(55% 75% at 88% 12%, rgba(79, 116, 184, 0.24) 0%, rgba(79, 116, 184, 0) 60%),
+    radial-gradient(45% 65% at 12% 90%, rgba(240, 160, 75, 0.14) 0%, rgba(240, 160, 75, 0) 60%),
+    var(--section-color);
+  --grad-espresso-sec: radial-gradient(55% 70% at 96% 6%, rgba(240, 160, 75, 0.22) 0%, rgba(240, 160, 75, 0) 58%),
+    radial-gradient(45% 65% at 6% 94%, rgba(29, 92, 99, 0.24) 0%, rgba(29, 92, 99, 0) 60%),
+    #1c130d;
+  --grad-card-light: linear-gradient(180deg, #fffdf9 0%, #fcf7ef 100%);
+  --grad-partner-band: radial-gradient(60% 120% at 100% 0%, rgba(240, 160, 75, 0.42) 0%, rgba(240, 160, 75, 0) 60%),
+    linear-gradient(120deg, #4d3823 0%, #654c32 60%, #7a5e42 100%);
+  --grad-cta-tile: linear-gradient(110deg, #4d3823 0%, #654c32 58%, #826546 100%);
+  --grad-hero2-dark: radial-gradient(60% 80% at 88% 18%, rgba(240, 160, 75, 0.18) 0%, rgba(240, 160, 75, 0) 60%),
+    radial-gradient(50% 70% at 12% 90%, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0) 60%),
+    linear-gradient(160deg, rgba(255, 255, 255, 0.04) 0%, rgba(8, 6, 4, 0.34) 100%);
+  --grad-hero2-light: radial-gradient(55% 65% at 88% 15%, rgba(240, 160, 75, 0.14) 0%, rgba(240, 160, 75, 0) 60%),
+    radial-gradient(50% 60% at 10% 90%, rgba(29, 92, 99, 0.08) 0%, rgba(29, 92, 99, 0) 60%);
+  --grad-hero-cards-band: radial-gradient(60% 80% at 85% 0%, rgba(240, 160, 75, 0.14) 0%, rgba(240, 160, 75, 0) 60%),
+    linear-gradient(180deg, #0b2429 0%, #121c21 100%);
+  --grad-ai-banner: radial-gradient(65% 95% at 92% 12%, rgba(240, 160, 75, 0.34) 0%, rgba(240, 160, 75, 0) 60%),
+    radial-gradient(60% 85% at 6% 96%, rgba(29, 92, 99, 0.48) 0%, rgba(29, 92, 99, 0) 62%),
+    linear-gradient(135deg, #22160f 0%, #1c130d 55%, #2e2015 100%);
+  --grad-showcase: linear-gradient(155deg, rgba(255, 248, 238, 0.11) 0%, rgba(255, 248, 238, 0.04) 100%);
+  --grad-showcase-core: linear-gradient(135deg, rgba(29, 92, 99, 0.48) 0%, rgba(15, 61, 68, 0.56) 100%);
+  --grad-showcase-ai: linear-gradient(135deg, rgba(240, 160, 75, 0.22) 0%, rgba(140, 90, 43, 0.28) 100%);
+  --grad-photo: linear-gradient(150deg, #b57a42 0%, #7a4a22 45%, #1d5c63 100%);
+  --grad-h1-accent: linear-gradient(120deg, #fff8ee 0%, #f3c48e 55%, #f0a04b 100%);
+
+  /* Slide & Thumb Gradients */
+  --grad-slide-delivery: linear-gradient(135deg, #c68a4e 0%, #7a4a22 55%, #3a2414 100%);
+  --grad-slide-debt: linear-gradient(135deg, #b0698c 0%, #6e3150 55%, #3a1c2c 100%);
+  --grad-slide-sap: linear-gradient(135deg, #4f74b8 0%, #2a3e66 55%, #172238 100%);
+  --grad-slide-databricks: linear-gradient(135deg, #d86a3e 0%, #8a3520 55%, #3d1a12 100%);
+  --grad-slide-azure: linear-gradient(135deg, #3e8bd0 0%, #1d4e80 55%, #0e2a47 100%);
+  --grad-slide-analytics: linear-gradient(135deg, #cfa544 0%, #6e7a3a 50%, #1c3a2a 100%);
+
+  --grad-shade-delivery: linear-gradient(90deg, #3a2414 0%, #3a2414 34%, rgba(8, 6, 4, 0.35) 60%, rgba(8, 6, 4, 0) 76%),
+    linear-gradient(0deg, rgba(8, 6, 4, 0.75) 0%, rgba(8, 6, 4, 0) 38%);
+  --grad-shade-debt: linear-gradient(90deg, #3a1c2c 0%, #3a1c2c 34%, rgba(8, 6, 4, 0.35) 60%, rgba(8, 6, 4, 0) 76%),
+    linear-gradient(0deg, rgba(8, 6, 4, 0.75) 0%, rgba(8, 6, 4, 0) 38%);
+  --grad-shade-sap: linear-gradient(90deg, #172238 0%, #172238 34%, rgba(8, 6, 4, 0.35) 60%, rgba(8, 6, 4, 0) 76%),
+    linear-gradient(0deg, rgba(8, 6, 4, 0.75) 0%, rgba(8, 6, 4, 0) 38%);
+  --grad-shade-databricks: linear-gradient(90deg, #3d1a12 0%, #3d1a12 34%, rgba(8, 6, 4, 0.35) 60%, rgba(8, 6, 4, 0) 76%),
+    linear-gradient(0deg, rgba(8, 6, 4, 0.75) 0%, rgba(8, 6, 4, 0) 38%);
+  --grad-shade-azure: linear-gradient(90deg, #0e2a47 0%, #0e2a47 34%, rgba(8, 6, 4, 0.35) 60%, rgba(8, 6, 4, 0) 76%),
+    linear-gradient(0deg, rgba(8, 6, 4, 0.75) 0%, rgba(8, 6, 4, 0) 38%);
+  --grad-shade-analytics: linear-gradient(90deg, #1c3a2a 0%, #1c3a2a 34%, rgba(8, 6, 4, 0.35) 60%, rgba(8, 6, 4, 0) 76%),
+    linear-gradient(0deg, rgba(8, 6, 4, 0.75) 0%, rgba(8, 6, 4, 0) 38%);
+
+  --grad-thumb-overview: linear-gradient(135deg, #1d5c63 0%, #0b3036 100%);
+  --grad-thumb-delivery: linear-gradient(135deg, #c68a4e 0%, #3a2414 100%);
+  --grad-thumb-debt: linear-gradient(135deg, #b0698c 0%, #3a1c2c 100%);
+  --grad-thumb-sap: linear-gradient(135deg, #4f74b8 0%, #172238 100%);
+  --grad-thumb-databricks: linear-gradient(135deg, #d86a3e 0%, #3d1a12 100%);
+  --grad-thumb-azure: linear-gradient(135deg, #3e8bd0 0%, #0e2a47 100%);
+  --grad-thumb-analytics: linear-gradient(135deg, #cfa544 0%, #1c3a2a 100%);
+
+  /* ---------- Arc UI Accent Alignment ---------- */
+  --arc-accent: #654c32;
+  --arc-accent-hover: #7a5c3d;
+  --arc-accent-ink: #fff8ee;
+
+  /* ---------- Typography ---------- */
+  --font-display: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-sans: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --arc-font-sans: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --arc-font-display: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-h2: clamp(1.875rem, 3.4vw, 2.625rem);
+  --text-h1: clamp(2.25rem, 4.4vw, 3.625rem);
+  --text-hero: clamp(2.625rem, 5.4vw, 4.5rem);
+
+  --leading-tight: 1.06;
+  --leading-snug: 1.18;
+  --leading-body: 1.6;
+  --tracking-tight: -0.02em;
+  --tracking-eyebrow: 0.04em;
+
+  /* ---------- Layout & Spacing ---------- */
+  --container-max: 1200px;
+  --container-px: 32px;
+  --container-px-mobile: 22px;
+  --section-py: 96px;
+  --section-py-mobile: 72px;
+
+  /* ---------- Radii ---------- */
+  --radius-sm: 18px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-card: 24px;
+  --radius-xl: 36px;
+  --radius-pill: 18px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-sm: 0 4px 14px rgba(42, 29, 21, 0.06);
+  --shadow-md: 0 10px 28px rgba(42, 29, 21, 0.08), 0 2px 6px rgba(42, 29, 21, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --shadow-lg: 0 16px 38px rgba(42, 29, 21, 0.14);
+  --shadow-card-hover: 0 18px 40px rgba(42, 29, 21, 0.13), 0 0 0 1px rgba(240, 160, 75, 0.35), inset 0 1px 0 #ffffff;
+  --shadow-hero-card: 0 12px 30px rgba(8, 6, 4, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --shadow-hero-card-hover: 0 18px 40px rgba(8, 6, 4, 0.34), 0 0 0 1px rgba(240, 160, 75, 0.55), inset 0 1px 0 #ffffff;
+  --shadow-dropdown: 0 20px 48px rgba(12, 9, 7, 0.28);
+  --shadow-showcase: 0 24px 60px rgba(8, 6, 4, 0.42);
+  --shadow-btn-hover: 0 10px 24px rgba(8, 6, 4, 0.22);
+  --shadow-btn-active: 0 4px 10px rgba(8, 6, 4, 0.16);
+  --shadow-thumb-active: 0 10px 24px rgba(8, 6, 4, 0.45), 0 0 0 1px rgba(240, 160, 75, 0.45);
+  --shadow-cta-tile: 0 18px 40px rgba(74, 45, 20, 0.18);
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 220ms;
+  --duration-base: 380ms;
+
+  /* Extracted UI tints & surface tokens */
+  --color-ui-tint-1: rgba(8, 6, 4, 0.28);
+  --color-ui-tint-2: rgba(8, 6, 4, 0.45);
+  --color-ui-tint-3: rgba(240, 160, 75, 0);
+  --color-ui-tint-4: rgba(29, 92, 99, 0.11);
+  --color-ui-tint-5: rgba(29, 92, 99, 0);
+  --color-ui-tint-6: rgba(240, 160, 75, 0.1);
+  --color-ui-tint-7: rgba(47, 111, 176, 0.08);
+  --color-ui-tint-8: rgba(47, 111, 176, 0);
+  --color-ui-tint-9: rgba(79, 116, 184, 0.24);
+  --color-ui-tint-10: rgba(79, 116, 184, 0);
+  --color-ui-tint-11: rgba(29, 92, 99, 0.24);
+  --color-ui-tint-12: rgba(216, 198, 164, 0.55);
+  --color-ui-tint-13: rgba(42, 29, 21, 0.04);
+  --color-ui-tint-14: rgba(240, 160, 75, 0.65);
+  --color-ui-tint-15: rgba(42, 29, 21, 0.13);
+  --color-ui-tint-16: rgba(8, 6, 4, 0.2);
+  --color-ui-tint-17: rgba(8, 6, 4, 0.16);
+  --color-ui-tint-18: rgba(255, 255, 255, 0.06);
+  --color-ui-tint-19: rgba(255, 255, 255, 0);
+  --color-ui-tint-20: rgba(255, 255, 255, 0.04);
+  --color-ui-tint-21: rgba(8, 6, 4, 0.34);
+  --color-ui-tint-22: rgba(29, 92, 99, 0.08);
+  --color-ui-tint-23: rgba(140, 90, 43, 0.12);
+  --color-ui-tint-24: rgba(42, 29, 21, 0.06);
+  --color-ui-tint-25: rgba(42, 29, 21, 0.22);
+  --color-ui-tint-26: rgba(34, 22, 15, 0.82);
+  --color-ui-tint-27: rgba(34, 22, 15, 0.1);
+  --color-ui-tint-28: rgba(74, 45, 20, 0.1);
+  --color-ui-tint-29: rgba(42, 29, 21, 0.16);
+  --color-ui-tint-30: rgba(232, 160, 90, 0.8);
+  --color-ui-tint-31: rgba(232, 160, 90, 0.15);
+  --color-ui-tint-32: rgba(127, 198, 194, 0.3);
+  --color-ui-tint-33: rgba(242, 230, 211, 0.4);
+  --color-ui-tint-34: rgba(205, 127, 50, 0.45);
+  --color-ui-tint-35: rgba(192, 192, 192, 0.32);
+  --color-ui-tint-36: rgba(232, 190, 80, 0.45);
+  --color-ui-tint-37: rgba(62, 139, 208, 0.45);
+  --color-ui-tint-38: rgba(232, 120, 90, 0.6);
+  --color-ui-tint-39: rgba(240, 160, 75, 0.5);
+  --color-ui-tint-40: rgba(74, 45, 20, 0.08);
+  --color-ui-tint-41: rgba(8, 6, 4, 0.22);
+  --color-ui-tint-42: rgba(101, 76, 50, 0.45);
+  --color-ui-tint-43: rgba(101, 76, 50, 0);
+  --color-ui-tint-44: rgba(11, 48, 54, 0.94);
+  --color-ui-tint-45: rgba(28, 22, 16, 0.88);
+  --color-ui-tint-46: rgba(101, 76, 50, 0.72);
+  --color-ui-tint-47: rgba(8, 6, 4, 0.74);
+  --color-ui-tint-48: rgba(8, 6, 4, 0);
+  --color-ui-hex-0b2429: #0b2429;
+  --color-ui-hex-121c21: #121c21;
+  --color-ui-tint-51: rgba(74, 45, 20, 0.2);
+  --color-ui-tint-52: rgba(8, 6, 4, 0.18);
+  --color-ui-tint-53: rgba(240, 160, 75, 0.34);
+  --color-ui-tint-54: rgba(29, 92, 99, 0.48);
+  --color-ui-hex-2e2015: #2e2015;
+  --color-ui-tint-56: rgba(8, 6, 4, 0.32);
+  --color-ui-tint-57: rgba(18, 13, 10, 0.24);
+  --color-ui-hex-1e2a3a: #1e2a3a;
+  --color-ui-hex-c68a4e: #c68a4e;
+  --color-ui-hex-b0698c: #b0698c;
+  --color-ui-hex-6e3150: #6e3150;
+  --color-ui-hex-4f74b8: #4f74b8;
+  --color-ui-hex-2a3e66: #2a3e66;
+  --color-ui-hex-1d4e80: #1d4e80;
+  --color-ui-hex-6e7a3a: #6e7a3a;
+  --color-ui-tint-66: rgba(8, 6, 4, 0.35);
+  --color-ui-tint-67: rgba(8, 6, 4, 0.75);
+  --color-ui-tint-68: rgba(255, 248, 238, 0.11);
+  --color-ui-tint-69: rgba(255, 248, 238, 0.04);
+  --color-ui-tint-70: rgba(8, 6, 4, 0.42);
+  --color-ui-tint-71: rgba(15, 61, 68, 0.56);
+  --color-ui-tint-72: rgba(127, 198, 194, 0.36);
+  --color-ui-tint-73: rgba(140, 90, 43, 0.28);
+  --color-ui-tint-74: rgba(42, 29, 21, 0.07);
+  --color-ui-tint-75: rgba(42, 29, 21, 0.12);
+  --color-ui-tint-76: rgba(42, 29, 21, 0.24);
+  --color-ui-tint-77: rgba(74, 45, 20, 0.18);
+}
