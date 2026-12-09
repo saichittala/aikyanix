@@ -741,7 +741,6 @@ export function HomePage() {
         <div className="container section-stack section-stack-lg">
           <div className="scenarios-head">
             <h2 className="h2 center-text">What this work can look like</h2>
-            <span className="ex-label">Illustrative scenarios, not client case studies</span>
           </div>
           <div className="scenarios-zigzag">
             {[
