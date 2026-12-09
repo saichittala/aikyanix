@@ -202,6 +202,7 @@ export default function App() {
   useEffect(() => {
     const selector = [
       'main .section-head-row',
+      'main .sec-head',
       'main .section-stack > .h2',
       'main .section-stack > .lead',
       'main .way-card',
@@ -227,56 +228,101 @@ export default function App() {
       'main .index-row',
       'main .feature-row',
       'main .scenario-row',
+      'main .ill-card',
+      'main .big-quote',
+      'main .doc-stack .doc',
+      'main .promise',
+      'main .principle',
+      'main .question',
+      'main .choice',
+      'main .guard',
+      'main .wcard',
+      'main .vs-col',
+      'main .step-panel',
+      'main .pain-strip',
+      'main .checklist > li',
+      'main .photo-box',
+      'main .story-text',
+      'main .cmp',
+      'main .table-wrap',
+      'main .form-card',
+      'main .direct-topic-card',
+      'main .alert-row',
+      'main .matrix',
     ].join(', ');
 
-    const nodes = Array.from(document.querySelectorAll<HTMLElement>(selector));
-    if (nodes.length === 0) return;
+    const mainEl = document.querySelector('main');
+    if (!mainEl) return;
 
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduced || typeof IntersectionObserver === 'undefined') {
-      nodes.forEach((el) => el.classList.add('is-revealed'));
-      return;
-    }
-
     const parentCounts = new WeakMap<Element, number>();
-    nodes.forEach((el) => {
-      el.classList.remove('is-revealed');
-      el.classList.add('scroll-reveal');
-      const parent = el.parentElement;
-      if (parent) {
-        const idx = parentCounts.get(parent) ?? 0;
-        parentCounts.set(parent, idx + 1);
-        el.style.setProperty('--reveal-delay', `${(idx % 4) * 65}ms`);
-      }
-    });
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-revealed');
-            observer.unobserve(entry.target);
+    const observer =
+      !reduced && typeof IntersectionObserver !== 'undefined'
+        ? new IntersectionObserver(
+            (entries, obs) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-revealed');
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.08, rootMargin: '0px 0px -36px 0px' },
+          )
+        : null;
+
+    let rafId = 0;
+
+    const registerNodes = (resetExisting: boolean) => {
+      const nodes = Array.from(mainEl.querySelectorAll<HTMLElement>(selector));
+      if (nodes.length === 0) return;
+
+      if (reduced || !observer) {
+        nodes.forEach((el) => el.classList.add('is-revealed'));
+        return;
+      }
+
+      const pending: HTMLElement[] = [];
+      nodes.forEach((el) => {
+        if (!resetExisting && el.classList.contains('scroll-reveal')) return;
+        el.classList.remove('is-revealed');
+        el.classList.add('scroll-reveal');
+        const parent = el.parentElement;
+        if (parent) {
+          const idx = parentCounts.get(parent) ?? 0;
+          parentCounts.set(parent, idx + 1);
+          el.style.setProperty('--reveal-delay', `${(idx % 4) * 65}ms`);
+        }
+        pending.push(el);
+      });
+
+      if (pending.length === 0) return;
+
+      rafId = window.requestAnimationFrame(() => {
+        const vh = window.innerHeight || 900;
+        pending.forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < vh * 0.94) {
+            el.classList.add('is-revealed');
+          } else {
+            observer.observe(el);
           }
         });
-      },
-      { threshold: 0.08, rootMargin: '0px 0px -36px 0px' },
-    );
-
-    const raf = window.requestAnimationFrame(() => {
-      const vh = window.innerHeight || 900;
-      nodes.forEach((el) => {
-        const rect = el.getBoundingClientRect();
-        if (rect.top < vh * 0.94) {
-          el.classList.add('is-revealed');
-        } else {
-          observer.observe(el);
-        }
       });
+    };
+
+    registerNodes(true);
+
+    const mutationObserver = new MutationObserver(() => {
+      registerNodes(false);
     });
+    mutationObserver.observe(mainEl, { childList: true, subtree: true });
 
     return () => {
-      window.cancelAnimationFrame(raf);
-      observer.disconnect();
+      window.cancelAnimationFrame(rafId);
+      observer?.disconnect();
+      mutationObserver.disconnect();
     };
   }, [route]);
 
