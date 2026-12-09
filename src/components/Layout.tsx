@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { SkeletonImage } from './Skeleton';
 import {
   BarChart3,
   Bot,
@@ -443,7 +444,7 @@ export function SiteFooter() {
 export function HeroMedia({ src, alt }: { src: string; alt: string }) {
   return (
     <div className="hero-media-frame">
-      <img src={src} alt={alt} loading="eager" decoding="async" />
+      <SkeletonImage src={src} alt={alt} tone="dark" loading="eager" decoding="async" />
     </div>
   );
 }

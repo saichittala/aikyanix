@@ -3,7 +3,7 @@ import { CheckSquare, ChevronRight } from 'lucide-react';
 import { Button as ArcButton } from '@/components/arc/button/button';
 import { ArrowLeft, ArrowRight, Icon, PlatformLogo } from '../components/Icons';
 import { CTATile, SiteNav } from '../components/Layout';
-import { copyAllPagesForFigma } from '../utils/exportAllPagesHtml';
+import { SkeletonImage } from '../components/Skeleton';
 
 interface HeroSlide {
   id: string;
@@ -225,6 +225,7 @@ export function HomePage() {
     if (copyState === 'copying') return;
     setCopyState('copying');
     try {
+      const { copyAllPagesForFigma } = await import('../utils/exportAllPagesHtml');
       await copyAllPagesForFigma();
       setCopyState('copied');
       window.setTimeout(() => setCopyState('idle'), 3000);
@@ -582,9 +583,10 @@ export function HomePage() {
               </div>
 
               <div className="ai-banner-media">
-                <img
+                <SkeletonImage
                   src="images/ai-ml.jpg"
                   alt="Governed AI assistants and agents on business data"
+                  tone="dark"
                   loading="lazy"
                   decoding="async"
                 />
@@ -651,9 +653,10 @@ export function HomePage() {
             </ol>
           </div>
           <div className="how-visual">
-            <img
+            <SkeletonImage
               src="images/how-we-work.jpg"
               alt="Structured data architecture and delivery approach"
+              tone="light"
               loading="lazy"
               decoding="async"
               className="photo-cover"
@@ -765,9 +768,10 @@ export function HomePage() {
                 className={`scenario-row${idx % 2 === 1 ? ' is-flipped' : ''}`}
               >
                 <div className="scenario-art">
-                  <img
+                  <SkeletonImage
                     src={ex.img}
                     alt={ex.alt}
+                    tone="light"
                     loading="lazy"
                     decoding="async"
                   />

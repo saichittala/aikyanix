@@ -2,6 +2,7 @@ import { ArrowRight, CheckIcon, Icon } from '../components/Icons';
 import { ScenarioIllustration } from '../components/ScenarioIllustrations';
 import { FaqList, Tabs, TechDebtQuiz } from '../components/Interactive';
 import { CTATile, DocStack, HeroMedia, PageHero } from '../components/Layout';
+import { SkeletonImage } from '../components/Skeleton';
 
 export function DataAiDeliveryPage() {
   const deliverySteps = [
@@ -778,9 +779,10 @@ export function DataPlatformsModernizationPage() {
               </ul>
             </div>
             <div className="photo-box photo-box-tall">
-              <img
+              <SkeletonImage
                 src="images/scenario-cloud.jpg"
                 alt="Cloud data lakehouse architecture"
+                tone="light"
                 loading="lazy"
                 decoding="async"
                 className="photo-cover"
@@ -1139,9 +1141,10 @@ export function AiMachineLearningPage() {
               </p>
             </div>
             <div className="photo-box photo-box-xl">
-              <img
+              <SkeletonImage
                 src="images/scenario-ai.jpg"
                 alt="Governed AI and machine learning architecture"
+                tone="light"
                 loading="lazy"
                 decoding="async"
                 className="photo-cover"

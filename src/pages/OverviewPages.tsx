@@ -7,6 +7,7 @@ import { Textarea as ArcTextarea } from '@/components/arc/textarea/textarea';
 import { ArrowRight, CheckIcon, Icon } from '../components/Icons';
 import { ArcSelect, FaqList } from '../components/Interactive';
 import { CTATile, HeroMedia, PageHero } from '../components/Layout';
+import { SkeletonImage } from '../components/Skeleton';
 
 export function AboutPage() {
   return (
@@ -41,9 +42,10 @@ export function AboutPage() {
           <div className="story">
             <div className="story-photo">
               <div className="photo-box photo-box-tall">
-                <img
+                <SkeletonImage
                   src="images/how-we-work.jpg"
                   alt="Data architecture and consulting collaboration"
+                  tone="light"
                   loading="lazy"
                   decoding="async"
                   className="photo-cover"
@@ -147,9 +149,10 @@ export function AboutPage() {
             </div>
             <div>
               <div className="photo-box photo-box-md">
-                <img
+                <SkeletonImage
                   src="images/global-reach.jpg"
                   alt="Aikyanix Core US delivery and global client support"
+                  tone="light"
                   loading="lazy"
                   decoding="async"
                   className="photo-cover"
@@ -188,9 +191,10 @@ export function AboutPage() {
             ].map((leader) => (
               <div key={leader.role} className="person">
                 <div className="avatar">
-                  <img
+                  <SkeletonImage
                     src={leader.img}
                     alt={leader.role}
+                    tone="light"
                     loading="lazy"
                     decoding="async"
                   />

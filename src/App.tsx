@@ -1,32 +1,50 @@
-import { useEffect, useState } from 'react';
+import { Suspense, lazy, useEffect, useState } from 'react';
 import { SiteFooter } from './components/Layout';
+import { PageSkeleton } from './components/Skeleton';
 import { HomePage } from './pages/HomePage';
-import {
-  AboutPage,
-  ContactPage,
-  LegalPage,
-  NotFoundPage,
-  PartnerPage,
-  ServicesOverviewPage,
-} from './pages/OverviewPages';
-import {
-  AiMachineLearningPage,
-  AnalyticsBiPlanningPage,
-  DataAiDeliveryPage,
-  DataEngineeringIntegrationPage,
-  DataGovernanceSupportPage,
-  DataPlatformsModernizationPage,
-  DataStrategyArchitecturePage,
-  TechDebtReductionPage,
-} from './pages/ServicePages';
-import {
-  AiAgentsPage,
-  AzureServicesPage,
-  DatabricksPage,
-  DataAnalyticsPage,
-  SapProgramsPage,
-  TechnologyOverviewPage,
-} from './pages/TechnologyPages';
+
+const AboutPage = lazy(() => import('./pages/OverviewPages').then((m) => ({ default: m.AboutPage })));
+const ContactPage = lazy(() => import('./pages/OverviewPages').then((m) => ({ default: m.ContactPage })));
+const LegalPage = lazy(() => import('./pages/OverviewPages').then((m) => ({ default: m.LegalPage })));
+const NotFoundPage = lazy(() => import('./pages/OverviewPages').then((m) => ({ default: m.NotFoundPage })));
+const PartnerPage = lazy(() => import('./pages/OverviewPages').then((m) => ({ default: m.PartnerPage })));
+const ServicesOverviewPage = lazy(() =>
+  import('./pages/OverviewPages').then((m) => ({ default: m.ServicesOverviewPage })),
+);
+
+const AiMachineLearningPage = lazy(() =>
+  import('./pages/ServicePages').then((m) => ({ default: m.AiMachineLearningPage })),
+);
+const AnalyticsBiPlanningPage = lazy(() =>
+  import('./pages/ServicePages').then((m) => ({ default: m.AnalyticsBiPlanningPage })),
+);
+const DataAiDeliveryPage = lazy(() =>
+  import('./pages/ServicePages').then((m) => ({ default: m.DataAiDeliveryPage })),
+);
+const DataEngineeringIntegrationPage = lazy(() =>
+  import('./pages/ServicePages').then((m) => ({ default: m.DataEngineeringIntegrationPage })),
+);
+const DataGovernanceSupportPage = lazy(() =>
+  import('./pages/ServicePages').then((m) => ({ default: m.DataGovernanceSupportPage })),
+);
+const DataPlatformsModernizationPage = lazy(() =>
+  import('./pages/ServicePages').then((m) => ({ default: m.DataPlatformsModernizationPage })),
+);
+const DataStrategyArchitecturePage = lazy(() =>
+  import('./pages/ServicePages').then((m) => ({ default: m.DataStrategyArchitecturePage })),
+);
+const TechDebtReductionPage = lazy(() =>
+  import('./pages/ServicePages').then((m) => ({ default: m.TechDebtReductionPage })),
+);
+
+const AiAgentsPage = lazy(() => import('./pages/TechnologyPages').then((m) => ({ default: m.AiAgentsPage })));
+const AzureServicesPage = lazy(() => import('./pages/TechnologyPages').then((m) => ({ default: m.AzureServicesPage })));
+const DatabricksPage = lazy(() => import('./pages/TechnologyPages').then((m) => ({ default: m.DatabricksPage })));
+const DataAnalyticsPage = lazy(() => import('./pages/TechnologyPages').then((m) => ({ default: m.DataAnalyticsPage })));
+const SapProgramsPage = lazy(() => import('./pages/TechnologyPages').then((m) => ({ default: m.SapProgramsPage })));
+const TechnologyOverviewPage = lazy(() =>
+  import('./pages/TechnologyPages').then((m) => ({ default: m.TechnologyOverviewPage })),
+);
 
 interface PageMeta {
   title: string;
@@ -313,7 +331,9 @@ export default function App() {
 
   return (
     <div className="site">
-      <main>{renderPage()}</main>
+      <main>
+        <Suspense fallback={<PageSkeleton />}>{renderPage()}</Suspense>
+      </main>
       <SiteFooter />
     </div>
   );
