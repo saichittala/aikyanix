@@ -4877,13 +4877,13 @@ a.way:hover {
 
 .service-tile[data-service] {
   color: var(--text-on-dark);
-  border: 1px solid rgba(255, 244, 224, 0.16);
-  box-shadow: inset 0 1px 0 rgba(255, 244, 224, 0.22), 0 18px 40px rgba(0, 0, 0, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
 }
 
 .service-tile[data-service]:hover {
-  border-color: rgba(255, 244, 224, 0.38);
-  box-shadow: inset 0 1px 0 rgba(255, 244, 224, 0.32), 0 24px 52px rgba(0, 0, 0, 0.45);
+  border-color: rgba(255, 255, 255, 0.24);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.26);
 }
 
 .service-tile[data-service] strong {
@@ -4895,76 +4895,60 @@ a.way:hover {
 }
 
 .service-tile[data-service] .service-tile-icon {
-  background: rgba(255, 255, 255, 0.14);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   color: var(--color-white);
 }
 
 .service-tile[data-service] .service-tile-icon.is-featured {
-  background: linear-gradient(135deg, #F0C06D 0%, #D99B38 100%);
-  border-color: rgba(255, 244, 224, 0.4);
+  background: var(--accent);
+  border-color: transparent;
   color: var(--text-dark-ink);
 }
 
 .service-tile[data-service] .service-tile-chevron {
-  color: var(--color-white);
-  opacity: 0.85;
+  color: rgba(255, 255, 255, 0.72);
+  opacity: 1;
 }
 
 .service-tile[data-service='data-ai-delivery'] {
-  background:
-    radial-gradient(90% 95% at 10% 0%, rgba(245, 158, 11, 0.44) 0%, transparent 58%),
-    radial-gradient(75% 80% at 92% 100%, rgba(217, 119, 6, 0.28) 0%, transparent 62%),
-    linear-gradient(145deg, #4A280D 0%, #291608 55%, #160C04 100%);
+  background: #241911;
+  border-color: #3D2B1D;
 }
 
 .service-tile[data-service='tech-debt-reduction'] {
-  background:
-    radial-gradient(90% 95% at 10% 0%, rgba(236, 72, 153, 0.40) 0%, transparent 58%),
-    radial-gradient(75% 80% at 92% 100%, rgba(168, 85, 247, 0.26) 0%, transparent 62%),
-    linear-gradient(145deg, #471530 0%, #260B1A 55%, #14060E 100%);
+  background: #23151E;
+  border-color: #3B2332;
 }
 
 .service-tile[data-service='data-strategy-architecture'] {
-  background:
-    radial-gradient(90% 95% at 10% 0%, rgba(20, 184, 166, 0.42) 0%, transparent 58%),
-    radial-gradient(75% 80% at 92% 100%, rgba(56, 189, 248, 0.24) 0%, transparent 62%),
-    linear-gradient(145deg, #0C3B40 0%, #062024 55%, #031214 100%);
+  background: #102428;
+  border-color: #1D3E45;
 }
 
 .service-tile[data-service='data-engineering-integration'] {
-  background:
-    radial-gradient(90% 95% at 10% 0%, rgba(99, 102, 241, 0.44) 0%, transparent 58%),
-    radial-gradient(75% 80% at 92% 100%, rgba(59, 130, 246, 0.28) 0%, transparent 62%),
-    linear-gradient(145deg, #1B2B5C 0%, #0E1736 55%, #070C1D 100%);
+  background: #131C2E;
+  border-color: #233352;
 }
 
 .service-tile[data-service='data-platforms-cloud-modernization'] {
-  background:
-    radial-gradient(90% 95% at 10% 0%, rgba(14, 165, 233, 0.44) 0%, transparent 58%),
-    radial-gradient(75% 80% at 92% 100%, rgba(37, 99, 235, 0.28) 0%, transparent 62%),
-    linear-gradient(145deg, #0E355E 0%, #071D36 55%, #04101F 100%);
+  background: #102030;
+  border-color: #1E3954;
 }
 
 .service-tile[data-service='analytics-bi-planning'] {
-  background:
-    radial-gradient(90% 95% at 10% 0%, rgba(234, 179, 8, 0.40) 0%, transparent 58%),
-    radial-gradient(75% 80% at 92% 100%, rgba(16, 185, 129, 0.24) 0%, transparent 62%),
-    linear-gradient(145deg, #333812 0%, #1C200A 55%, #0F1205 100%);
+  background: #1E2112;
+  border-color: #34391F;
 }
 
 .service-tile[data-service='ai-machine-learning'] {
-  background:
-    radial-gradient(90% 95% at 10% 0%, rgba(249, 115, 22, 0.44) 0%, transparent 58%),
-    radial-gradient(75% 80% at 92% 100%, rgba(239, 68, 68, 0.28) 0%, transparent 62%),
-    linear-gradient(145deg, #4D1D10 0%, #290F09 55%, #160704 100%);
+  background: #261612;
+  border-color: #42261F;
 }
 
 .service-tile[data-service='data-governance-quality-support'] {
-  background:
-    radial-gradient(90% 95% at 10% 0%, rgba(212, 148, 76, 0.40) 0%, transparent 58%),
-    radial-gradient(75% 80% at 92% 100%, rgba(139, 92, 246, 0.22) 0%, transparent 62%),
-    linear-gradient(145deg, #38281C 0%, #1E1510 55%, #110B08 100%);
+  background: #201A15;
+  border-color: #382D24;
 }
 
 .tech-tiles-grid {
@@ -5854,28 +5838,28 @@ a.way:hover {
 }
 
 .tech-card[data-tech] {
-  border-top: 0;
-  border: 1px solid rgba(255, 244, 224, 0.18);
-  color: var(--text-on-dark);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 18px 40px rgba(24, 18, 12, 0.20);
+  border: 1px solid var(--tech-border, rgba(28, 22, 16, 0.09));
+  border-top: 3px solid var(--tech-accent, var(--color-teal-mid));
+  color: var(--text-primary);
+  box-shadow: 0 8px 22px rgba(24, 18, 12, 0.06);
 }
 
 .tech-card[data-tech]:hover {
-  border-color: rgba(255, 244, 224, 0.38);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32), 0 24px 52px rgba(24, 18, 12, 0.28);
+  box-shadow: 0 14px 32px rgba(24, 18, 12, 0.11);
 }
 
 .tech-card[data-tech] strong {
-  color: var(--color-white);
+  color: var(--text-primary);
 }
 
 .tech-card[data-tech] span {
-  color: var(--text-on-dark-soft);
+  color: var(--text-muted);
 }
 
 .tech-card[data-tech] .plat-emblem,
 .tech-card[data-tech] .plat-emblem span {
-  background: rgba(255, 255, 255, 0.94);
+  background: #FFFFFF;
+  border: 1px solid rgba(28, 22, 16, 0.08);
   color: var(--text-primary);
 }
 
@@ -5895,8 +5879,8 @@ a.way:hover {
 }
 
 .tech-card-chevron {
-  color: var(--color-white);
-  opacity: 0.85;
+  color: var(--bronze);
+  opacity: 0.78;
   flex-shrink: 0;
   transition: transform var(--duration-fast) var(--ease-out), opacity var(--duration-fast) var(--ease-out);
 }
@@ -5907,31 +5891,27 @@ a.way:hover {
 }
 
 .tech-card[data-tech='sap'] {
-  background:
-    radial-gradient(90% 95% at 10% 0%, rgba(59, 130, 246, 0.46) 0%, transparent 58%),
-    radial-gradient(75% 80% at 92% 100%, rgba(56, 189, 248, 0.26) 0%, transparent 62%),
-    linear-gradient(145deg, #1A2D5C 0%, #0D1836 56%, #070D1F 100%);
+  background: #F3F6FB;
+  --tech-border: #D8E2F0;
+  --tech-accent: #2563EB;
 }
 
 .tech-card[data-tech='databricks'] {
-  background:
-    radial-gradient(90% 95% at 10% 0%, rgba(249, 115, 22, 0.46) 0%, transparent 58%),
-    radial-gradient(75% 80% at 92% 100%, rgba(251, 113, 133, 0.26) 0%, transparent 62%),
-    linear-gradient(145deg, #4F1D11 0%, #2B100A 56%, #170805 100%);
+  background: #FCF4F1;
+  --tech-border: #EFD9D1;
+  --tech-accent: #EA580C;
 }
 
 .tech-card[data-tech='azure'] {
-  background:
-    radial-gradient(90% 95% at 10% 0%, rgba(14, 165, 233, 0.46) 0%, transparent 58%),
-    radial-gradient(75% 80% at 92% 100%, rgba(99, 102, 241, 0.26) 0%, transparent 62%),
-    linear-gradient(145deg, #0D345E 0%, #081B36 56%, #040E1E 100%);
+  background: #F2F7FC;
+  --tech-border: #D2E3F4;
+  --tech-accent: #0284C7;
 }
 
 .tech-card[data-tech='fabric'] {
-  background:
-    radial-gradient(90% 95% at 10% 0%, rgba(16, 185, 129, 0.42) 0%, transparent 58%),
-    radial-gradient(75% 80% at 92% 100%, rgba(250, 204, 21, 0.22) 0%, transparent 62%),
-    linear-gradient(145deg, #103D2A 0%, #082117 56%, #04120C 100%);
+  background: #F2F8F5;
+  --tech-border: #CFE5DA;
+  --tech-accent: #059669;
 }
 
 /* Diagram & Chart Coordinates */
