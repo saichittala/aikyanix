@@ -4912,43 +4912,43 @@ a.way:hover {
 }
 
 .service-tile[data-service='data-ai-delivery'] {
-  background: #241911;
-  border-color: #3D2B1D;
+  background: #523117;
+  border-color: #754723;
 }
 
 .service-tile[data-service='tech-debt-reduction'] {
-  background: #23151E;
-  border-color: #3B2332;
+  background: #4E213C;
+  border-color: #733258;
 }
 
 .service-tile[data-service='data-strategy-architecture'] {
-  background: #102428;
-  border-color: #1D3E45;
+  background: #16474F;
+  border-color: #236B75;
 }
 
 .service-tile[data-service='data-engineering-integration'] {
-  background: #131C2E;
-  border-color: #233352;
+  background: #21335C;
+  border-color: #334E8A;
 }
 
 .service-tile[data-service='data-platforms-cloud-modernization'] {
-  background: #102030;
-  border-color: #1E3954;
+  background: #163F66;
+  border-color: #246199;
 }
 
 .service-tile[data-service='analytics-bi-planning'] {
-  background: #1E2112;
-  border-color: #34391F;
+  background: #3E451B;
+  border-color: #5E682B;
 }
 
 .service-tile[data-service='ai-machine-learning'] {
-  background: #261612;
-  border-color: #42261F;
+  background: #59261A;
+  border-color: #853B29;
 }
 
 .service-tile[data-service='data-governance-quality-support'] {
-  background: #201A15;
-  border-color: #382D24;
+  background: #453324;
+  border-color: #694E38;
 }
 
 .tech-tiles-grid {
@@ -5944,26 +5944,26 @@ a.way:hover {
 }
 
 .tech-card[data-tech='sap'] {
-  background: #F3F6FB;
-  --tech-border: #D8E2F0;
+  background: #E6EEF9;
+  --tech-border: #C2D4F0;
   --tech-accent: #2563EB;
 }
 
 .tech-card[data-tech='databricks'] {
-  background: #FCF4F1;
-  --tech-border: #EFD9D1;
+  background: #FCEAE3;
+  --tech-border: #F5C7B6;
   --tech-accent: #EA580C;
 }
 
 .tech-card[data-tech='azure'] {
-  background: #F2F7FC;
-  --tech-border: #D2E3F4;
+  background: #E3F0FB;
+  --tech-border: #B8D7F4;
   --tech-accent: #0284C7;
 }
 
 .tech-card[data-tech='fabric'] {
-  background: #F2F8F5;
-  --tech-border: #CFE5DA;
+  background: #E2F3EB;
+  --tech-border: #B5DEC9;
   --tech-accent: #059669;
 }
 
