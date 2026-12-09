@@ -738,31 +738,34 @@ export function HomePage() {
 
       {/* ILLUSTRATIVE SCENARIOS */}
       <section className="section bg-cream">
-        <div className="container section-stack">
-          <div>
-            <h2 className="h2">What this work can look like</h2>
+        <div className="container section-stack section-stack-lg">
+          <div className="scenarios-head">
+            <h2 className="h2 center-text">What this work can look like</h2>
             <span className="ex-label">Illustrative scenarios, not client case studies</span>
           </div>
-          <div className="scenarios-grid">
+          <div className="scenarios-zigzag">
             {[
               {
-                img: 'images/cloud-modernization.jpg',
-                alt: 'Unified cloud data lakehouse architecture',
+                img: 'images/illustrator_1.svg',
+                alt: 'Bringing sales and inventory data into one governed cloud platform',
                 text: 'A distributor brings sales and inventory data from three systems into one governed cloud platform, replacing a weekly spreadsheet process.',
               },
               {
-                img: 'images/sap-enterprise.jpg',
-                alt: 'Executive financial and SAP Datasphere analytics',
+                img: 'images/illustrator_2.svg',
+                alt: 'Planning a phased SAP BW to SAP Datasphere modernization',
                 text: 'A finance team plans a phased move from SAP BW to SAP Datasphere while existing reports keep running.',
               },
               {
-                img: 'images/partner-collab.jpg',
-                alt: 'Consulting partnership and embedded data delivery',
+                img: 'images/illustrator_3.svg',
+                alt: 'Specialist consultants rebuilding a client reporting layer',
                 text: 'A consulting firm adds two Aikyanix Core consultants to rebuild a client’s reporting layer under its own project lead.',
               },
-            ].map((ex) => (
-              <div key={ex.text} className="scenario-card">
-                <div className="scenario-photo">
+            ].map((ex, idx) => (
+              <div
+                key={ex.text}
+                className={`scenario-row${idx % 2 === 1 ? ' is-flipped' : ''}`}
+              >
+                <div className="scenario-art">
                   <img
                     src={ex.img}
                     alt={ex.alt}
@@ -770,7 +773,9 @@ export function HomePage() {
                     decoding="async"
                   />
                 </div>
-                <p>{ex.text}</p>
+                <div className="scenario-copy">
+                  <p>{ex.text}</p>
+                </div>
               </div>
             ))}
           </div>

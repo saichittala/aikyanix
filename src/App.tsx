@@ -208,6 +208,7 @@ export default function App() {
       'main .person',
       'main .index-row',
       'main .feature-row',
+      'main .scenario-row',
     ].join(', ');
 
     const nodes = Array.from(document.querySelectorAll<HTMLElement>(selector));
