@@ -312,21 +312,30 @@ export function SiteNav({ currentRoute }: { currentRoute: string }) {
   );
 }
 
-export function CTATile() {
+export interface CTATileProps {
+  heading?: string;
+  body?: string;
+  buttonLabel?: string;
+  buttonHref?: string;
+}
+
+export function CTATile({
+  heading = 'Tell us what you’re working on.',
+  body = 'Share a few details about your project or partnership need. We’ll reply within 2 business days with next steps, or an honest view if we’re not the right fit.',
+  buttonLabel = 'Start a conversation',
+  buttonHref = '#contact',
+}: CTATileProps) {
   return (
     <section className="cta-tile-sec">
       <div className="container">
         <div className="cta-tile">
           <LogoMark width={260} height={248} className="cta-mark" />
           <div className="cta-copy">
-            <h2>Tell us what you’re working on.</h2>
-            <p>
-              Share a few details about your project or partnership need. We’ll reply within 2
-              business days with next steps, or an honest view if we’re not the right fit.
-            </p>
+            <h2>{heading}</h2>
+            <p>{body}</p>
           </div>
-          <a className="btn btn-cream" href="#contact">
-            Start a conversation <ArrowRight />
+          <a className="btn btn-cream" href={buttonHref}>
+            {buttonLabel} <ArrowRight />
           </a>
         </div>
       </div>

@@ -114,7 +114,11 @@ export function TechnologyOverviewPage() {
         </div>
       </section>
 
-      <CTATile />
+      <CTATile
+        heading="Not sure which platform fits?"
+        body="Tell us what you’re running today and what you want to achieve. We’ll give you an honest view."
+        buttonLabel="Talk to us"
+      />
     </>
   );
 }
@@ -328,7 +332,11 @@ export function SapProgramsPage() {
         </div>
       </section>
 
-      <CTATile />
+      <CTATile
+        heading="Planning your next step with SAP?"
+        body="Tell us about your current landscape and what you’re trying to achieve. We’ll help you map a practical way forward."
+        buttonLabel="Talk about your SAP landscape"
+      />
     </>
   );
 }
@@ -494,7 +502,11 @@ export function DatabricksPage() {
         </div>
       </section>
 
-      <CTATile />
+      <CTATile
+        heading="Planning a Databricks project?"
+        body="Tell us where you are today, whether that’s a first workspace or a platform that needs fixing. We’ll suggest a practical next step."
+        buttonLabel="Discuss your Databricks project"
+      />
     </>
   );
 }
@@ -669,7 +681,11 @@ export function AzureServicesPage() {
         </div>
       </section>
 
-      <CTATile />
+      <CTATile
+        heading="Building on Azure?"
+        body="Tell us what you’re running today and where you want to go. We’ll help you plan a secure, practical path."
+        buttonLabel="Talk about Azure"
+      />
     </>
   );
 }
@@ -848,7 +864,11 @@ export function DataAnalyticsPage() {
         </div>
       </section>
 
-      <CTATile />
+      <CTATile
+        heading="Want Power BI reporting people rely on?"
+        body="Tell us which reports cause the most friction today. We’ll suggest where to start."
+        buttonLabel="Improve your reporting"
+      />
     </>
   );
 }
@@ -1061,7 +1081,11 @@ export function AiAgentsPage() {
         </div>
       </section>
 
-      <CTATile />
+      <CTATile
+        heading="Have a task an agent could take on?"
+        body="Tell us about a process that’s slow, repetitive or manual. We’ll help you judge whether an AI assistant or agent is a good fit, and what a safe first step looks like."
+        buttonLabel="Explore AI and agents"
+      />
     </>
   );
 }

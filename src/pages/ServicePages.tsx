@@ -193,7 +193,11 @@ export function DataAiDeliveryPage() {
         </div>
       </section>
 
-      <CTATile />
+      <CTATile
+        heading="Have a project that needs to get done?"
+        body="Tell us what you’re trying to deliver and by when. We’ll come back with a clear view of how we can help."
+        buttonLabel="Discuss your project"
+      />
     </>
   );
 }
@@ -362,7 +366,11 @@ export function TechDebtReductionPage() {
         </div>
       </section>
 
-      <CTATile />
+      <CTATile
+        heading="Find out what your tech debt is costing you."
+        body="Tell us about your environment and where changes feel slow or risky. We’ll suggest a practical first review."
+        buttonLabel="Request a tech debt review"
+      />
     </>
   );
 }
